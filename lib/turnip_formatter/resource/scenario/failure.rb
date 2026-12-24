@@ -117,7 +117,7 @@ module TurnipFormatter
           method = Regexp.escape(method)
 
           line = exception.backtrace.find do |backtrace|
-            backtrace.match(/#{filepath}:(\d+):in `#{method}'/)
+            backtrace.match(/#{filepath}:(\d+):in [`'](?:.*[#.])?#{method}'/)
           end
 
           Regexp.last_match[1].to_i if line
