@@ -24,6 +24,9 @@ Gem::Specification.new do |spec|
   # For ruby >= 2.1
   spec.add_dependency 'activesupport', '>= 4.2.7', '< 9.0'
 
+  # ostruct is a bundled gem since Ruby 4.0
+  spec.add_dependency 'ostruct'
+
   spec.add_development_dependency 'test-unit'
   spec.add_development_dependency 'test-unit-rr'
   spec.add_development_dependency 'bundler'

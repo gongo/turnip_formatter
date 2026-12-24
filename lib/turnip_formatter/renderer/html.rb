@@ -1,3 +1,5 @@
+require 'uri'
+
 module TurnipFormatter
   module Renderer
     module Html
